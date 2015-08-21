@@ -11,7 +11,7 @@ Note: "4 -ge 2" will not have any meaning outside the "if" statement.
 
 You can save shell commands in a code file (a shell script file), which should end in the expression .sh. To be safe, so that it executes as a bash shell script from any shell, it's best to put
 
-#!/bin/bash
+`#!/bin/bash`
 
 as the first line of the file, so that it is always executed using the bash shell.
 
